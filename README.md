@@ -804,7 +804,7 @@ Welcome to join our community to discuss agentic visual generation:
 
 If you have any suggestions or find this repo helpful, feel free to contact us.
 
-Email: [yinminghuang1828@gmail.com](mailto:yinminghuang1828@gmail.com), [francisshuyuan@gmail.com](mailto:francisshuyuan@gmail.com).
+Email: [26113050052@m.fudan.edu.cn](mailto:26113050052@m.fudan.edu.cn), [francisshuyuan@gmail.com](mailto:francisshuyuan@gmail.com).
 
 If you find our work useful, <b>please consider giving a star ⭐ to this github repository and citing it ❤️</b>:
 ```bib
