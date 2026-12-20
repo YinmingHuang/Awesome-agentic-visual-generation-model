@@ -607,6 +607,7 @@ L4 controllers retain completed-task experience that changes decisions on later 
 | [UniVA](https://arxiv.org/abs/2511.08521) | [GitHub](https://github.com/UniVA-Verse/univa) [![Stars](https://img.shields.io/github/stars/UniVA-Verse/univa?style=flat&label=stars)](https://github.com/UniVA-Verse/univa/stargazers) | [Website](https://univa.online/) | L1+L2+L3+L4 | Video | Persistent trajectory and user-preference memory for later workflows | 2025-11 |
 | [TemplateCraft: Agentic Visual Template Generation](https://arxiv.org/abs/2609.31451) | - | - | L1+L2+L3+L4 | Image, Video | Completed-task errors and revision traces are retained for future template workflows | 2026-09 |
 | [ImageRSI: Verification-Driven Recursive Self-Improvement for Agentic Image Generation](https://arxiv.org/abs/2610.32120) | - | - | L1+L3+L4 | Image, Editing | Validated cross-task repair experience and offline judge updates | 2026-10 |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) | - | - | - | - |
 
 ### Reusable Procedures and Skills
 
